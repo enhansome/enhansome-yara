@@ -19,7 +19,7 @@
             "open_issues": 0,
             "owner": "Neo23x0",
             "repo": "YARA-Performance-Guidelines",
-            "stars": 177,
+            "stars": 178,
             "topics": []
           },
           "first_seen": "2026-08-28T23:31:22.235Z"
@@ -67,7 +67,7 @@
             "open_issues": 27,
             "owner": "Yara-Rules",
             "repo": "rules",
-            "stars": 4972,
+            "stars": 4973,
             "topics": []
           },
           "first_seen": "2026-08-28T23:31:22.235Z"
@@ -84,11 +84,11 @@
             "id": 215366713,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T09:13:48Z",
-            "open_issues": 26,
+            "last_commit": "2026-11-30T10:53:44Z",
+            "open_issues": 27,
             "owner": "kevoreilly",
             "repo": "CAPEv2",
-            "stars": 3721,
+            "stars": 3726,
             "topics": [
               "cape",
               "configs",
@@ -115,11 +115,11 @@
             "id": 51743885,
             "language": "YARA",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-22T11:18:35Z",
+            "last_commit": "2026-11-30T10:35:42Z",
             "open_issues": 28,
             "owner": "Neo23x0",
             "repo": "signature-base",
-            "stars": 3083,
+            "stars": 3085,
             "topics": [
               "anti-virus",
               "dfir",
@@ -219,7 +219,7 @@
             "open_issues": 6,
             "owner": "elastic",
             "repo": "protections-artifacts",
-            "stars": 1521,
+            "stars": 1522,
             "topics": []
           },
           "first_seen": "2026-08-28T23:31:22.235Z"
@@ -269,7 +269,7 @@
             "open_issues": 2,
             "owner": "reversinglabs",
             "repo": "reversinglabs-yara-rules",
-            "stars": 957,
+            "stars": 958,
             "topics": [
               "indicators-of-compromise",
               "malware-detection",
@@ -299,7 +299,7 @@
             "open_issues": 0,
             "owner": "advanced-threat-research",
             "repo": "Yara-Rules",
-            "stars": 632,
+            "stars": 631,
             "topics": [
               "iocs",
               "threat-hunting",
@@ -539,7 +539,7 @@
             "open_issues": 17,
             "owner": "EmersonElectricCo",
             "repo": "fsf",
-            "stars": 293,
+            "stars": 292,
             "topics": [
               "file-analysis",
               "file-analyzer",
@@ -562,7 +562,7 @@
             "id": 804319384,
             "language": "YARA",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-29T16:52:01Z",
+            "last_commit": "2026-11-29T22:35:37Z",
             "open_issues": 2,
             "owner": "HydraDragonAntivirus",
             "repo": "HydraDragonAntivirus",
@@ -1341,7 +1341,7 @@
             "id": 1231682626,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T18:51:13Z",
+            "last_commit": "2026-12-01T04:25:45Z",
             "open_issues": 0,
             "owner": "cystack",
             "repo": "stealer-fingerprints",
@@ -1401,7 +1401,7 @@
             "id": 641880877,
             "language": "YARA",
             "license": null,
-            "last_commit": "2026-11-29T16:20:38Z",
+            "last_commit": "2026-11-30T17:19:43Z",
             "open_issues": 0,
             "owner": "filescanio",
             "repo": "fsYara",
@@ -1624,11 +1624,11 @@
             "id": 8077402,
             "language": "PHP",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-28T09:59:11Z",
-            "open_issues": 2983,
+            "last_commit": "2026-11-30T13:07:47Z",
+            "open_issues": 2993,
             "owner": "MISP",
             "repo": "MISP",
-            "stars": 6715,
+            "stars": 6718,
             "topics": [
               "cti",
               "cybersecurity",
@@ -1666,11 +1666,11 @@
             "id": 215366713,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T09:13:48Z",
-            "open_issues": 26,
+            "last_commit": "2026-11-30T10:53:44Z",
+            "open_issues": 27,
             "owner": "kevoreilly",
             "repo": "CAPEv2",
-            "stars": 3721,
+            "stars": 3726,
             "topics": [
               "cape",
               "configs",
@@ -1733,11 +1733,11 @@
             "id": 47927876,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T12:08:35Z",
-            "open_issues": 70,
+            "last_commit": "2026-11-30T11:01:27Z",
+            "open_issues": 71,
             "owner": "yeti-platform",
             "repo": "yeti",
-            "stars": 2051,
+            "stars": 2052,
             "topics": [
               "dfir",
               "enrichment",
@@ -1897,7 +1897,7 @@
             "open_issues": 18,
             "owner": "target",
             "repo": "strelka",
-            "stars": 1008,
+            "stars": 1009,
             "topics": [
               "cfc",
               "detection",
@@ -2005,11 +2005,11 @@
             "id": 753881685,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T12:07:34Z",
-            "open_issues": 9,
+            "last_commit": "2026-11-30T16:15:14Z",
+            "open_issues": 7,
             "owner": "chainguard-dev",
             "repo": "malcontent",
-            "stars": 691,
+            "stars": 692,
             "topics": [
               "binary",
               "linux",
@@ -2105,7 +2105,7 @@
             "id": 1146898804,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T16:22:14Z",
+            "last_commit": "2026-11-30T07:55:44Z",
             "open_issues": 41,
             "owner": "Karib0u",
             "repo": "rustinel",
@@ -2442,7 +2442,7 @@
             "open_issues": 17,
             "owner": "EmersonElectricCo",
             "repo": "fsf",
-            "stars": 293,
+            "stars": 292,
             "topics": [
               "file-analysis",
               "file-analyzer",
@@ -2606,7 +2606,7 @@
             "open_issues": 10,
             "owner": "fox-it",
             "repo": "mkYARA",
-            "stars": 221,
+            "stars": 220,
             "topics": []
           },
           "first_seen": "2026-08-28T23:31:22.235Z"
@@ -2852,7 +2852,7 @@
             "open_issues": 34,
             "owner": "avast",
             "repo": "yaramod",
-            "stars": 128,
+            "stars": 129,
             "topics": []
           },
           "first_seen": "2026-08-28T23:31:22.235Z"
@@ -4792,7 +4792,7 @@
             "id": 231619464,
             "language": "XML",
             "license": null,
-            "last_commit": "2026-11-27T15:05:02Z",
+            "last_commit": "2026-11-30T21:00:16Z",
             "open_issues": 0,
             "owner": "notepad-plus-plus",
             "repo": "userDefinedLanguages",
@@ -4962,7 +4962,7 @@
             "open_issues": 53,
             "owner": "Hack-with-Github",
             "repo": "Awesome-Hacking",
-            "stars": 126916,
+            "stars": 127048,
             "topics": [
               "android",
               "awesome",
@@ -4989,11 +4989,11 @@
             "id": 75189212,
             "language": null,
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T15:50:29Z",
-            "open_issues": 11,
+            "last_commit": "2026-11-29T22:05:08Z",
+            "open_issues": 1,
             "owner": "jivoi",
             "repo": "awesome-osint",
-            "stars": 31446,
+            "stars": 31478,
             "topics": [
               "awesome-list",
               "osint",
@@ -5015,10 +5015,10 @@
             "language": null,
             "license": null,
             "last_commit": "2026-07-25T12:15:45Z",
-            "open_issues": 194,
+            "open_issues": 196,
             "owner": "enaqx",
             "repo": "awesome-pentest",
-            "stars": 27879,
+            "stars": 27885,
             "topics": [
               "awesome",
               "awesome-list"
@@ -5042,7 +5042,7 @@
             "open_issues": 72,
             "owner": "carpedm20",
             "repo": "awesome-hacking",
-            "stars": 17603,
+            "stars": 17615,
             "topics": [
               "awesome",
               "hacking"
@@ -5063,10 +5063,10 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2026-01-11T02:00:26Z",
-            "open_issues": 438,
+            "open_issues": 440,
             "owner": "sbilly",
             "repo": "awesome-security",
-            "stars": 15185,
+            "stars": 15191,
             "topics": [
               "awesome-list",
               "security"
@@ -5086,11 +5086,11 @@
             "id": 48246447,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-23T15:52:20Z",
+            "last_commit": "2026-11-30T11:16:37Z",
             "open_issues": 0,
             "owner": "analysis-tools-dev",
             "repo": "static-analysis",
-            "stars": 14930,
+            "stars": 14935,
             "topics": [
               "analysis",
               "awesome-list",
@@ -5121,7 +5121,7 @@
             "open_issues": 25,
             "owner": "rshipp",
             "repo": "awesome-malware-analysis",
-            "stars": 14480,
+            "stars": 14479,
             "topics": [
               "analysis-framework",
               "automated-analysis",
@@ -5162,7 +5162,7 @@
             "open_issues": 180,
             "owner": "hslatman",
             "repo": "awesome-threat-intelligence",
-            "stars": 10908,
+            "stars": 10912,
             "topics": [
               "awesome",
               "awesome-list",
@@ -5212,10 +5212,10 @@
             "language": null,
             "license": "Apache-2.0",
             "last_commit": "2026-11-26T11:28:53Z",
-            "open_issues": 123,
+            "open_issues": 124,
             "owner": "meirwah",
             "repo": "awesome-incident-response",
-            "stars": 9620,
+            "stars": 9623,
             "topics": [
               "awesome",
               "awesome-list",
@@ -5245,7 +5245,7 @@
             "open_issues": 31,
             "owner": "jivoi",
             "repo": "awesome-ml-for-cybersecurity",
-            "stars": 9594,
+            "stars": 9595,
             "topics": [
               "awesome-list",
               "cyber-security",
@@ -5300,7 +5300,7 @@
             "open_issues": 23,
             "owner": "onlurking",
             "repo": "awesome-infosec",
-            "stars": 5802,
+            "stars": 5805,
             "topics": [
               "awesome",
               "courses",
@@ -5327,10 +5327,10 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2026-11-24T08:15:08Z",
-            "open_issues": 16,
+            "open_issues": 17,
             "owner": "cugu",
             "repo": "awesome-forensics",
-            "stars": 5268,
+            "stars": 5272,
             "topics": [
               "computer-forensics",
               "dfir",
@@ -5355,10 +5355,10 @@
             "language": null,
             "license": null,
             "last_commit": "2026-01-05T12:27:34Z",
-            "open_issues": 79,
+            "open_issues": 80,
             "owner": "0x4D31",
             "repo": "awesome-threat-detection",
-            "stars": 4812,
+            "stars": 4813,
             "topics": [
               "awesome",
               "awesome-list",
@@ -5408,7 +5408,7 @@
             "open_issues": 2,
             "owner": "qazbnm456",
             "repo": "awesome-cve-poc",
-            "stars": 3550,
+            "stars": 3551,
             "topics": [
               "awesome",
               "cve",
@@ -5433,7 +5433,7 @@
             "open_issues": 19,
             "owner": "caesar0301",
             "repo": "awesome-pcaptools",
-            "stars": 3447,
+            "stars": 3446,
             "topics": []
           },
           "first_seen": "2026-08-28T23:31:22.235Z"
@@ -5454,7 +5454,7 @@
             "open_issues": 14,
             "owner": "sroberts",
             "repo": "awesome-iocs",
-            "stars": 1036,
+            "stars": 1037,
             "topics": [
               "awesome",
               "awesome-list",
@@ -5481,7 +5481,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T21:40:23.912Z",
+    "last_updated": "2026-12-01T04:37:43.327Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome YARA rules, tools, and people.",
@@ -5493,7 +5493,7 @@
       "open_issues": 6,
       "owner": "pedramamini",
       "repo": "awesome-yara",
-      "stars": 4330,
+      "stars": 4329,
       "topics": [
         "awesome",
         "awesome-list",

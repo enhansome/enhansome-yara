@@ -6,13 +6,13 @@
 
 <h1 align="center">Awesome YARA</h1>
 
-A curated list of awesome YARA rules, tools, and resources. Inspired by [awesome-python](https://github.com/vinta/awesome-python) ⭐ 337,975 | 🐛 19 | 🌐 Python | 📅 2026-11-28 and [awesome-php](https://github.com/ziadoz/awesome-php) ⭐ 32,818 | 🐛 94 | 📅 2026-10-30.
+A curated list of awesome YARA rules, tools, and resources. Inspired by [awesome-python](https://github.com/vinta/awesome-python) ⭐ 338,232 | 🐛 19 | 🌐 Python | 📅 2026-11-28 and [awesome-php](https://github.com/ziadoz/awesome-php) ⭐ 32,821 | 🐛 95 | 📅 2026-10-30.
 
 > YARA is an ancronym for: YARA: Another Recursive Ancronym, or Yet Another Ridiculous Acronym. Pick your choice.
 >
 > \-- *[Victor M. Alvarez (@plusvic)](https://twitter.com/plusvic/status/778983467627479040)*
 
-[YARA](https://virustotal.github.io/yara/), the "pattern matching swiss knife for malware researchers (and everyone else)" is developed by [@plusvic](https://github.com/plusvic/) and [@VirusTotal](https://github.com/VirusTotal). View it on [GitHub](https://github.com/virustotal/yara) ⭐ 10,077 | 🐛 167 | 🌐 C | 📅 2026-11-24.
+[YARA](https://virustotal.github.io/yara/), the "pattern matching swiss knife for malware researchers (and everyone else)" is developed by [@plusvic](https://github.com/plusvic/) and [@VirusTotal](https://github.com/VirusTotal). View it on [GitHub](https://github.com/virustotal/yara) ⭐ 10,080 | 🐛 167 | 🌐 C | 📅 2026-11-24.
 
 ### Contents
 
@@ -43,16 +43,16 @@ Rule collections from prior years of the challenge: [100 Days of YARA](https://g
 
 ## Guides
 
-* [Yara Performance Guidelines](https://github.com/Neo23x0/YARA-Performance-Guidelines) ⭐ 177 | 🐛 0 | 📅 2025-02-11
+* [Yara Performance Guidelines](https://github.com/Neo23x0/YARA-Performance-Guidelines) ⭐ 178 | 🐛 0 | 📅 2025-02-11
 * [YARA-Style-Guide](https://github.com/Neo23x0/YARA-Style-Guide) ⭐ 82 | 🐛 2 | 📅 2024-02-17
 
 ## Rules
 
-* [YaraRules Project Official Repo](https://github.com/Yara-Rules/rules) ⭐ 4,972 | 🐛 27 | 🌐 YARA | 📅 2024-04-17 :eyes:
+* [YaraRules Project Official Repo](https://github.com/Yara-Rules/rules) ⭐ 4,973 | 🐛 27 | 🌐 YARA | 📅 2024-04-17 :eyes:
   * Large collection of rules constantly updated by the community.
-* [CAPE Rules](https://github.com/kevoreilly/CAPEv2/tree/master/data/yara) ⭐ 3,721 | 🐛 26 | 🌐 Python | 📅 2026-11-28 :eyes:
+* [CAPE Rules](https://github.com/kevoreilly/CAPEv2/tree/master/data/yara) ⭐ 3,726 | 🐛 27 | 🌐 Python | 📅 2026-11-30 :eyes:
   * Rules from various authors bundled with the Config And Payload Extraction Cuckoo Sandbox extension (see next section).
-* [Florian Roth Rules](https://github.com/Neo23x0/signature-base/tree/master/yara) ⭐ 3,083 | 🐛 28 | 🌐 YARA | 📅 2026-11-22 :eyes: :gem:
+* [Florian Roth Rules](https://github.com/Neo23x0/signature-base/tree/master/yara) ⭐ 3,085 | 🐛 28 | 🌐 YARA | 📅 2026-11-30 :eyes: :gem:
   * Florian Roth's signature base is a frequently updated collection of IOCs and YARA rules that cover a wide range of threats. There are dozens of rules which are actively maintained. Watch the repository to see rules evolve over time to address false positives / negatives.
 * [FireEye](https://github.com/fireeye/red_team_tool_countermeasures) ⚠️ Archived
   * FireEye Red Team countermeasures detection
@@ -60,13 +60,13 @@ Rule collections from prior years of the challenge: [100 Days of YARA](https://g
   * Collection of rules from Didier Stevens, author of a suite of tools for inspecting OLE/RTF/PDF. Didier's rules are worth scrutinizing and are generally written purposed towards hunting. New rules are frequently announced through the [NVISO Labs Blog](https://blog.nviso.eu/).
 * [ESET IOCs](https://github.com/eset/malware-ioc/) ⭐ 2,003 | 🐛 0 | 🌐 YARA | 📅 2026-11-10 :eyes:
   * Collection of YARA and Snort rules from IOCs collected by ESET researchers. There's about a dozen YARA Rules to glean from in this repo, search for file extension .yar. This repository is seemingly updated on a roughly monthly interval. New IOCs are often mentioned on the [ESET WeLiveSecurity Blog](https://www.welivesecurity.com/).
-* [Elastic Security YARA Rules](https://github.com/elastic/protections-artifacts/tree/main/yara) ⭐ 1,521 | 🐛 6 | 🌐 YARA | 📅 2026-11-23
+* [Elastic Security YARA Rules](https://github.com/elastic/protections-artifacts/tree/main/yara) ⭐ 1,522 | 🐛 6 | 🌐 YARA | 📅 2026-11-23
   * Elastic Security provides signature-based YARA rules within the Elastic Endpoint product. These rules are used to detect and prevent emerging threats within Linux, Windows, and macOS systems. Our repository holds over 1,000 YARA rules that are used every day to stop a wide range of threats including: Trojans, ransomware, cryptominers, attack penetration frameworks, and more.
 * [BinaryAlert YARA Rules](https://github.com/airbnb/binaryalert/tree/master/rules/public) ⭐ 1,454 | 🐛 43 | 🌐 Python | 📅 2023-12-12
   * A couple dozen rules written and released by AirBnB as part of their BinaryAlert tool (see next section). Detection for hack tools, malware, and ransomware across Linux, Window, and OS X. This is a new and active project.
-* [ReversingLabs YARA Rules](https://github.com/reversinglabs/reversinglabs-yara-rules) ⭐ 957 | 🐛 2 | 🌐 YARA | 📅 2025-11-03 :sparkles: :eyes:
+* [ReversingLabs YARA Rules](https://github.com/reversinglabs/reversinglabs-yara-rules) ⭐ 958 | 🐛 2 | 🌐 YARA | 📅 2025-11-03 :sparkles: :eyes:
   * A collection of yara rules published by ReversingLabs which covers exploits, infostealers, ransomware, trojans, and viruses.
-* [McAfee Advanced Threat Research Yara-Rules](https://github.com/advanced-threat-research/Yara-Rules) ⭐ 632 | 🐛 0 | 🌐 YARA | 📅 2025-03-18
+* [McAfee Advanced Threat Research Yara-Rules](https://github.com/advanced-threat-research/Yara-Rules) ⭐ 631 | 🐛 0 | 🌐 YARA | 📅 2025-03-18
   * Repository of YARA rules made by McAfee ATR Teams.
 * [Google Cloud Threat Intelligence(GCTI) Rules](https://github.com/chronicle/GCTI) ⚠️ Archived
   * Rules to detect CobaltStrike framework and Sliver implant.
@@ -86,7 +86,7 @@ Rule collections from prior years of the challenge: [100 Days of YARA](https://g
   * Large collection of open source rules aggregated from a variety of sources, including blogs and other more ephemeral sources. Over 100 categories, 1500 files, 4000 rules, and 20Mb. If you're going to pull down a single repo to play with, this is the one.
 * [StrangeRealIntel's Daily IOCs](https://github.com/StrangerealIntel/DailyIOC) ⭐ 318 | 🐛 6 | 🌐 YARA | 📅 2023-12-12 :gem: :sparkles: :eyes:
   * Regularly updated YARA rules covering a variety of fresh threats.
-* [FSF Rules](https://github.com/EmersonElectricCo/fsf/tree/master/fsf-server/yara) ⭐ 293 | 🐛 17 | 🌐 Python | 📅 2021-09-15
+* [FSF Rules](https://github.com/EmersonElectricCo/fsf/tree/master/fsf-server/yara) ⭐ 292 | 🐛 17 | 🌐 Python | 📅 2021-09-15
   * Mostly filetype detection rules, from the EmersonElectricCo FSF project (see next section).
 * [HydraDragonAntivirus](https://github.com/HydraDragonAntivirus/HydraDragonAntivirus) ⭐ 261 | 🐛 2 | 🌐 YARA | 📅 2026-11-29 :trophy:
   * World's largest open source YARA collection with no duplicates, no invalid ones and only few files. Also it contains ClamAV + YARA-X or YARA + Machine Learning + IDS canner and signatures and SUBLIME + CAPA + SIGMA signatures. Finally it has so big malware collection.
@@ -154,11 +154,11 @@ Rule collections from prior years of the challenge: [100 Days of YARA](https://g
   * Rules created for the Unprotect Project for detecting malware evasion techniques.
   - [Unprotect Project](https://unprotect.it/detection-rules/)
     * Detection Rule List.
-* [CyStack Stealer Fingerprints](https://github.com/cystack/stealer-fingerprints) ⭐ 23 | 🐛 0 | 🌐 Python | 📅 2026-11-29 :sparkles:
+* [CyStack Stealer Fingerprints](https://github.com/cystack/stealer-fingerprints) ⭐ 23 | 🐛 0 | 🌐 Python | 📅 2026-12-01 :sparkles:
   * YARA rules and field-signature fingerprints for 30+ infostealer log families including RedLine, Vidar, Lumma and StealC. Each family folder contains a rules.yar, a sanitized sample, and fingerprint metadata (banner strings, field keys).
 * [h3x2b Rules](https://github.com/h3x2b/yara-rules) ⭐ 22 | 🐛 0 | 🌐 YARA | 📅 2025-09-09 :gem:
   * Collection of signatures from h3x2b which stand out in that they are generic and can be used to assist in reverse engineering. There are YARA rules for identifying crypto routines, highly entropic sections (certificate discovery for example), discovering injection / hooking functionality, and more.
-* [Filescan.io Rules](https://github.com/filescanio/fsYara) ⭐ 21 | 🐛 0 | 🌐 YARA | 📅 2026-11-29 ✨
+* [Filescan.io Rules](https://github.com/filescanio/fsYara) ⭐ 21 | 🐛 0 | 🌐 YARA | 📅 2026-11-30 ✨
   * A collection of curated YARA rules used as part of the Filescan.io service.
 * [imp0rtp3's Rules](https://github.com/imp0rtp3/yara-rules) ⭐ 20 | 🐛 0 | 🌐 YARA | 📅 2021-11-26
   * A small repository which contains some browser based rules.
@@ -197,13 +197,13 @@ Rule collections from prior years of the challenge: [100 Days of YARA](https://g
 
 ## Tools
 
-* [MISP Threat Sharing](https://github.com/MISP/MISP) ⭐ 6,715 | 🐛 2,983 | 🌐 PHP | 📅 2026-11-28
+* [MISP Threat Sharing](https://github.com/MISP/MISP) ⭐ 6,718 | 🐛 2,993 | 🌐 PHP | 📅 2026-11-30
   * Threat intelligence platform including indicators, threat intelligence, malware samples and binaries. Includes support for sharing, generating, and validating YARA signatures.
-* [CAPE: Config And Payload Extraction](https://github.com/kevoreilly/CAPEv2) ⭐ 3,721 | 🐛 26 | 🌐 Python | 📅 2026-11-28 :eyes:
+* [CAPE: Config And Payload Extraction](https://github.com/kevoreilly/CAPEv2) ⭐ 3,726 | 🐛 27 | 🌐 Python | 📅 2026-11-30 :eyes:
   * Extension of Cuckoo specifically designed to extract payloads and configuration from malware. CAPE can detect a number of malware techniques or behaviours, as well as specific malware families, from its initial run on a sample. This detection then triggers a second run with a specific package, in order to extract the malware payload and possibly its configuration, for further analysis.
 * [APKiD](https://github.com/rednaga/APKiD) ⭐ 2,643 | 🐛 86 | 🌐 YARA | 📅 2026-10-21
   * Android Application Identifier for Packers, Protectors, Obfuscators and Oddities - PEiD for Android
-* [Yeti](https://github.com/yeti-platform/yeti) ⭐ 2,051 | 🐛 70 | 🌐 Python | 📅 2026-11-29
+* [Yeti](https://github.com/yeti-platform/yeti) ⭐ 2,052 | 🐛 71 | 🌐 Python | 📅 2026-11-30
   * Platform meant to organize observables, indicators of compromise, TTPs, and knowledge on threats in a single, unified repository.
 * [yarGen](https://github.com/Neo23x0/yarGen) ⭐ 1,828 | 🐛 15 | 🌐 Python | 📅 2026-01-10
   * YARA rule generator for finding related samples and hunting.
@@ -215,20 +215,20 @@ Rule collections from prior years of the challenge: [100 Days of YARA](https://g
   * Malware scanner for cloud-native, as part of CI/CD and at Runtime
 * [PasteHunter](https://github.com/kevthehermit/PasteHunter) ⭐ 1,146 | 🐛 21 | 🌐 Python | 📅 2026-01-10
   * Scan pastebin.com with YARA rules.
-* [Strelka](https://github.com/target/strelka) ⭐ 1,008 | 🐛 18 | 🌐 Python | 📅 2026-11-14
+* [Strelka](https://github.com/target/strelka) ⭐ 1,009 | 🐛 18 | 🌐 Python | 📅 2026-11-14
   * Detection-Oriented File Analysis System built on Python3, ZeroMQ, and YARA, primarily used for threat detection/hunting and intelligence gathering.
 * [ThreatIngestor](https://github.com/InQuest/ThreatIngestor/) ⭐ 935 | 🐛 16 | 🌐 Python | 📅 2026-05-26
   * Automatically extract and aggregate IOCs including YARA rules from many sources.
 * [Laika BOSS](https://github.com/lmco/laikaboss) ⭐ 752 | 🐛 26 | 🌐 Python | 📅 2024-12-16
   * [Whitepaper](https://github.com/lmco/laikaboss/blob/master/LaikaBOSS_Whitepaper.pdf) ⭐ 752 | 🐛 26 | 🌐 Python | 📅 2024-12-16
   * Object scanner and intrusion detection system that strives to achieve the following goals: Scalable, Flexible, Verbose.
-* [bincapz](https://github.com/chainguard-dev/bincapz) ⭐ 691 | 🐛 9 | 🌐 Go | 📅 2026-11-29
+* [bincapz](https://github.com/chainguard-dev/bincapz) ⭐ 692 | 🐛 7 | 🌐 Go | 📅 2026-11-30
   * Enumerates program capabilities and malicious behaviors using fragment analysis..
 * [MITRE MultiScanner](https://github.com/mitre/multiscanner) ⭐ 620 | 🐛 39 | 🌐 Python | 📅 2019-10-08
   * File analysis framework that assists the user in evaluating a set of files by automatically running a suite of tools for the user and aggregating the output.
 * [iocextract](https://github.com/InQuest/python-iocextract) ⭐ 582 | 🐛 2 | 🌐 Python | 📅 2024-08-28
   * Advanced Indicator of Compromise (IOC) extractor, with YARA rule extraction.
-* [Rustinel](https://github.com/Karib0u/rustinel) ⭐ 545 | 🐛 41 | 🌐 Rust | 📅 2026-11-27
+* [Rustinel](https://github.com/Karib0u/rustinel) ⭐ 545 | 🐛 41 | 🌐 Rust | 📅 2026-11-30
   * Open-source endpoint detection engine for Windows and Linux that scans executables with YARA on process creation and combines results with Sigma and IOC detections.
 * [MalConfScan](https://github.com/JPCERTCC/MalConfScan) ⭐ 497 | 🐛 4 | 🌐 Python | 📅 2023-12-22
   * MalConfScan is a Volatility plugin extracts configuration data of known malware. This tool searches for malware in memory images and dumps configuration data. In addition, this tool has a function to list strings to which malicious code refers.
@@ -254,7 +254,7 @@ Rule collections from prior years of the challenge: [100 Days of YARA](https://g
   * Automatically curate open source yara rules and run scans.
 * [Fnord](https://github.com/Neo23x0/Fnord) ⭐ 303 | 🐛 1 | 🌐 Shell | 📅 2022-02-12
   * Pattern extractor for obfuscated code.
-* [Emerson File Scanning Framework (FSF)](https://github.com/EmersonElectricCo/fsf) ⭐ 293 | 🐛 17 | 🌐 Python | 📅 2021-09-15
+* [Emerson File Scanning Framework (FSF)](https://github.com/EmersonElectricCo/fsf) ⭐ 292 | 🐛 17 | 🌐 Python | 📅 2021-09-15
   * Modular, recursive file scanning solution.
 * [Vxsig](https://github.com/google/vxsig) ⭐ 288 | 🐛 4 | 🌐 C++ | 📅 2026-05-04 :sparkles:
   * Automatically generate AV byte signatures from sets of similar binaries.
@@ -266,7 +266,7 @@ Rule collections from prior years of the challenge: [100 Days of YARA](https://g
   * IDA Pro, Cutter, and BinaryNinja plugin that provides easy creation of YARA rules for ASCII & hex strings between a given start and end address.
 * [Sysmon EDR](https://github.com/ion-storm/sysmon-edr) ⭐ 228 | 🐛 1 | 🌐 PowerShell | 📅 2021-05-01 :sparkles:
   * YARA scanning, process killing, network blocking, and more.
-* [mkYARA](https://github.com/fox-it/mkYARA) ⭐ 221 | 🐛 10 | 🌐 Python | 📅 2021-10-07
+* [mkYARA](https://github.com/fox-it/mkYARA) ⭐ 220 | 🐛 10 | 🌐 Python | 📅 2021-10-07
   * Generate YARA rules based on binary code.
 * [halogen](https://github.com/target/halogen) ⚠️ Archived
   * Halogen is a tool to automate the creation of yara rules against image files embedded within a malicious document.
@@ -284,7 +284,7 @@ Rule collections from prior years of the challenge: [100 Days of YARA](https://g
   * Visually inspect and force decode YARA and regex matches found in both binary and text data. With Colors.
 * [CrowdStrike Feed Management System](https://github.com/CrowdStrike/CrowdFMS) ⚠️ Archived
   * Framework for automating collection and processing of samples from VirusTotal, and executing commands based on YARA rule matches.
-* [yaramod](https://github.com/avast/yaramod) ⭐ 128 | 🐛 34 | 🌐 C++ | 📅 2026-10-23
+* [yaramod](https://github.com/avast/yaramod) ⭐ 129 | 🐛 34 | 🌐 C++ | 📅 2026-10-23
   * A library that provides parsing of YARA rules into AST and a C++ programming interface to build new YARA rulesets.
 * [CCCS-Yara](https://github.com/CybercentreCanada/CCCS-Yara) ⭐ 119 | 🐛 4 | 🌐 Python | 📅 2026-11-27
   * YARA rule metadata specification and validation utility.
@@ -484,7 +484,7 @@ Rule collections from prior years of the challenge: [100 Days of YARA](https://g
 
 ## Syntax Highlighters
 
-* Notepad++: [userDefinedLanguages](https://github.com/notepad-plus-plus/userDefinedLanguages/blob/master/udl-list.md) ⭐ 840 | 🐛 0 | 🌐 XML | 📅 2026-11-27
+* Notepad++: [userDefinedLanguages](https://github.com/notepad-plus-plus/userDefinedLanguages/blob/master/udl-list.md) ⭐ 840 | 🐛 0 | 🌐 XML | 📅 2026-11-30
 * Visual Studio Code: [vscode-yara](https://github.com/infosec-intern/vscode-yara) ⭐ 63 | 🐛 13 | 🌐 TypeScript | 📅 2024-01-10
 * Atom: [language-yara](https://github.com/blacktop/language-yara) ⚠️ Archived
 * Sublime Text: [YaraSyntax](https://github.com/nyx0/YaraSyntax/) ⭐ 19 | 🐛 0 | 🌐 YARA | 📅 2025-11-30
@@ -509,25 +509,25 @@ We're aggregating the Twitter handles for anyone involved with the projects on t
 
 ## Related Awesome Lists
 
-* [HackwithGithub](https://github.com/Hack-with-Github/Awesome-Hacking) ⭐ 126,916 | 🐛 53 | 📅 2026-10-27
-* [OSINT](https://github.com/jivoi/awesome-osint) ⭐ 31,446 | 🐛 11 | 📅 2026-11-28
-* [Pentesting](https://github.com/enaqx/awesome-pentest) ⭐ 27,879 | 🐛 194 | 📅 2026-07-25
-* [Hacking](https://github.com/carpedm20/awesome-hacking) ⭐ 17,603 | 🐛 72 | 📅 2024-06-02
-* [Security](https://github.com/sbilly/awesome-security) ⭐ 15,185 | 🐛 438 | 📅 2026-01-11
-* [Static Analysis](https://github.com/analysis-tools-dev/static-analysis) ⭐ 14,930 | 🐛 0 | 🌐 Rust | 📅 2026-11-23
-* [Malware Analysis](https://github.com/rshipp/awesome-malware-analysis) ⭐ 14,480 | 🐛 25 | 📅 2024-06-07
-* [Threat Intelligence](https://github.com/hslatman/awesome-threat-intelligence) ⭐ 10,908 | 🐛 180 | 📅 2026-10-30
+* [HackwithGithub](https://github.com/Hack-with-Github/Awesome-Hacking) ⭐ 127,048 | 🐛 53 | 📅 2026-10-27
+* [OSINT](https://github.com/jivoi/awesome-osint) ⭐ 31,478 | 🐛 1 | 📅 2026-11-29
+* [Pentesting](https://github.com/enaqx/awesome-pentest) ⭐ 27,885 | 🐛 196 | 📅 2026-07-25
+* [Hacking](https://github.com/carpedm20/awesome-hacking) ⭐ 17,615 | 🐛 72 | 📅 2024-06-02
+* [Security](https://github.com/sbilly/awesome-security) ⭐ 15,191 | 🐛 440 | 📅 2026-01-11
+* [Static Analysis](https://github.com/analysis-tools-dev/static-analysis) ⭐ 14,935 | 🐛 0 | 🌐 Rust | 📅 2026-11-30
+* [Malware Analysis](https://github.com/rshipp/awesome-malware-analysis) ⭐ 14,479 | 🐛 25 | 📅 2024-06-07
+* [Threat Intelligence](https://github.com/hslatman/awesome-threat-intelligence) ⭐ 10,912 | 🐛 180 | 📅 2026-10-30
 * [Honeypots](https://github.com/paralax/awesome-honeypots) ⭐ 10,698 | 🐛 40 | 🌐 Python | 📅 2026-06-01
-* [Incident-Response](https://github.com/meirwah/awesome-incident-response) ⭐ 9,620 | 🐛 123 | 📅 2026-11-26
-* [ML for Cyber Security](https://github.com/jivoi/awesome-ml-for-cybersecurity) ⭐ 9,594 | 🐛 31 | 📅 2024-08-19
+* [Incident-Response](https://github.com/meirwah/awesome-incident-response) ⭐ 9,623 | 🐛 124 | 📅 2026-11-26
+* [ML for Cyber Security](https://github.com/jivoi/awesome-ml-for-cybersecurity) ⭐ 9,595 | 🐛 31 | 📅 2024-08-19
 * [Crawler](https://github.com/BruceDone/awesome-crawler) ⭐ 7,376 | 🐛 41 | 📅 2024-06-16
-* [Infosec](https://github.com/onlurking/awesome-infosec) ⭐ 5,802 | 🐛 23 | 📅 2026-08-28
-* [Forensics](https://github.com/Cugu/awesome-forensics) ⭐ 5,268 | 🐛 16 | 📅 2026-11-24
-* [Threat Detection](https://github.com/0x4D31/awesome-threat-detection) ⭐ 4,812 | 🐛 79 | 📅 2026-01-05
+* [Infosec](https://github.com/onlurking/awesome-infosec) ⭐ 5,805 | 🐛 23 | 📅 2026-08-28
+* [Forensics](https://github.com/Cugu/awesome-forensics) ⭐ 5,272 | 🐛 17 | 📅 2026-11-24
+* [Threat Detection](https://github.com/0x4D31/awesome-threat-detection) ⭐ 4,813 | 🐛 80 | 📅 2026-01-05
 * [Reversing](https://github.com/tylerha97/awesome-reversing) ⭐ 4,527 | 🐛 20 | 📅 2023-08-19
-* [CVE PoC](https://github.com/qazbnm456/awesome-cve-poc) ⭐ 3,550 | 🐛 2 | 📅 2022-01-04
-* [PCAP Tools](https://github.com/caesar0301/awesome-pcaptools) ⭐ 3,447 | 🐛 19 | 📅 2025-09-03
-* [IOCs](https://github.com/sroberts/awesome-iocs) ⭐ 1,036 | 🐛 14 | 🌐 Shell | 📅 2026-10-01
+* [CVE PoC](https://github.com/qazbnm456/awesome-cve-poc) ⭐ 3,551 | 🐛 2 | 📅 2022-01-04
+* [PCAP Tools](https://github.com/caesar0301/awesome-pcaptools) ⭐ 3,446 | 🐛 19 | 📅 2025-09-03
+* [IOCs](https://github.com/sroberts/awesome-iocs) ⭐ 1,037 | 🐛 14 | 🌐 Shell | 📅 2026-10-01
 
 ## Contributing
 
@@ -538,8 +538,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ### Contributors
 
-[![awesome-yara contributors](https://contrib.rocks/image?repo=inquest/awesome-yara\&max=100)](https://github.com/inquest/awesome-yara/graphs/contributors) ⭐ 4,330 | 🐛 6 | 📅 2026-06-15
+[![awesome-yara contributors](https://contrib.rocks/image?repo=inquest/awesome-yara\&max=100)](https://github.com/inquest/awesome-yara/graphs/contributors) ⭐ 4,329 | 🐛 6 | 📅 2026-06-15
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
